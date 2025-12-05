@@ -1,0 +1,35 @@
+# Build outputs
+bin/
+obj/
+build/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Runtime files
+*.db
+*.db-shm
+*.db-wal
+appsettings.Development.json
+
+# Logs
+logs/
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# User settings
+*.userprefs
+
+# NuGet
+packages/
+*.nupkg
+
+# VS Code
+.vscode/launch.json
+.vscode/tasks.json
